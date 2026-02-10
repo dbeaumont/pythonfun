@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏆 Badges - PythonFun</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">🐍</span>
+                <span class="logo-text">PythonFun</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="lessons.html" class="nav-link">📚 Leçons</a>
+                <a href="badges.html" class="nav-link">🏆 Badges</a>
+                <a href="progress.html" class="nav-link">📊 Progression</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="progress-mini">
+            <div class="progress-mini-bar" id="miniProgress"></div>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h1>🏆 Collection de Badges</h1>
+        <p>Débloque des badges en complétant les leçons et les exercices !</p>
+    </div>
+
+    <div class="badges-container">
+        <div class="badges-grid" id="badgesGrid"></div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>🐍 PythonFun - Apprends Python en t'amusant !</p>
+            <p class="footer-sub">Fait avec ❤️ pour les développeurs en herbe</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/badges-page.js"></script>
+    <script>
+        document.getElementById('navToggle').addEventListener('click', () => {
+            document.getElementById('navLinks').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

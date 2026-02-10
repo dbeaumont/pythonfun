@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PythonFun - Apprends Python en t'amusant !</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">🐍</span>
+                <span class="logo-text">PythonFun</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="lessons.html" class="nav-link">📚 Leçons</a>
+                <a href="badges.html" class="nav-link">🏆 Badges</a>
+                <a href="progress.html" class="nav-link">📊 Progression</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="progress-mini">
+            <div class="progress-mini-bar" id="miniProgress"></div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Apprends <span class="highlight">Python</span><br>
+                    en t'amusant ! 🐍
+                </h1>
+                <p class="hero-subtitle">
+                    20 leçons interactives pour devenir un pro de Python.<br>
+                    Des exercices avec du <strong>vrai code exécutable</strong>, des badges à débloquer et zéro prise de tête !
+                </p>
+                <div class="hero-buttons">
+                    <a href="lessons.html" class="btn btn-primary btn-lg">
+                        🚀 Commencer l'aventure
+                    </a>
+                    <a href="progress.html" class="btn btn-secondary btn-lg">
+                        📊 Ma progression
+                    </a>
+                </div>
+                <div class="hero-stats" id="heroStats">
+                    <div class="stat">
+                        <span class="stat-number" id="statLessons">0</span>
+                        <span class="stat-label">leçons complétées</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" id="statExercises">0</span>
+                        <span class="stat-label">exercices réussis</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" id="statBadges">0</span>
+                        <span class="stat-label">badges débloqués</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-preview">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="code-title">mon_premier_programme.py</span>
+                    </div>
+                    <pre class="code-body"><code><span class="comment"># Mon premier programme Python !</span>
+<span class="keyword">print</span>(<span class="string">"Salut le monde ! 🌍"</span>)
+
+nom = <span class="keyword">input</span>(<span class="string">"Comment tu t'appelles ? "</span>)
+<span class="keyword">print</span>(<span class="string">f"Bienvenue <span class="escape">{nom}</span> ! 🐍"</span>)
+
+<span class="keyword">for</span> i <span class="keyword">in</span> <span class="builtin">range</span>(<span class="number">3</span>):
+    <span class="keyword">print</span>(<span class="string">f"Python c'est fun x<span class="escape">{i+1}</span>"</span>)</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <h2 class="section-title">Pourquoi PythonFun ? 🤔</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">💻</div>
+                    <h3>Code exécutable</h3>
+                    <p>Écris du vrai code Python et vois le résultat instantanément grâce à l'exécution directe dans le navigateur !</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎮</div>
+                    <h3>Apprends en jouant</h3>
+                    <p>Des badges à collectionner, une progression visible et des défis motivants pour rester accroché !</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Partout, tout le temps</h3>
+                    <p>Fonctionne sur ordi, tablette et mobile. Pas besoin d'installer quoi que ce soit !</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🐍</div>
+                    <h3>Python, le langage star</h3>
+                    <p>Le langage le plus populaire au monde : IA, jeux vidéo, web, data science... tout est possible !</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="levels-preview">
+            <h2 class="section-title">Le programme 📋</h2>
+            <div class="levels-grid">
+                <div class="level-card level-beginner">
+                    <div class="level-badge">🌱 Débutant</div>
+                    <h3>Les bases</h3>
+                    <p>Hello World, variables, types de données, opérateurs et conditions.</p>
+                    <span class="level-lessons">Leçons 1-5</span>
+                </div>
+                <div class="level-card level-intermediate">
+                    <div class="level-badge">⚡ Intermédiaire</div>
+                    <h3>Montée en puissance</h3>
+                    <p>Boucles, listes, fonctions, manipulation de texte et entrées utilisateur.</p>
+                    <span class="level-lessons">Leçons 6-10</span>
+                </div>
+                <div class="level-card level-advanced">
+                    <div class="level-badge">🏛️ Avancé</div>
+                    <h3>Programmation Objet</h3>
+                    <p>Introduction à la POO, classes, constructeurs, héritage et polymorphisme.</p>
+                    <span class="level-lessons">Leçons 11-15</span>
+                </div>
+                <div class="level-card level-expert">
+                    <div class="level-badge">👑 Expert</div>
+                    <h3>Niveau pro</h3>
+                    <p>Encapsulation, dictionnaires, exceptions, modules et projet final.</p>
+                    <span class="level-lessons">Leçons 16-20</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>🐍 PythonFun - Apprends Python en t'amusant !</p>
+            <p class="footer-sub">Fait avec ❤️ pour les développeurs en herbe</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script>
+        // Navigation mobile toggle
+        document.getElementById('navToggle').addEventListener('click', () => {
+            document.getElementById('navLinks').classList.toggle('active');
+        });
+
+        // Stats on homepage
+        const progress = new ProgressManager();
+        document.getElementById('statLessons').textContent = progress.getCompletedLessons().length;
+        document.getElementById('statExercises').textContent = progress.getCompletedExercises().length;
+        document.getElementById('statBadges').textContent = progress.getUnlockedBadges().length;
+
+        // Mini progress bar
+        const pct = progress.getProgressPercentage();
+        document.getElementById('miniProgress').style.width = pct + '%';
+    </script>
+</body>
+</html>
